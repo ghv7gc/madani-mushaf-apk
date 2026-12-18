@@ -15,16 +15,16 @@ https://github.com/ghv7gc/madani-mushaf-apk/releases/latest
 
 ## النسخة الحالية
 
-- 1.4 (كود 70)
-- ملف: `madani-mushaf-v1.4-c70.apk`
+- 1.4 (كود 71)
+- ملف: `madani-mushaf-v1.4-c71.apk`
 - الحجم: 53,842,421 بايت
-- md5: `d38d3f3fd246dff2ae030918252d43fd`
+- md5: `c8ef2bda82727011e338af8289223378`
 
 بعد التنزيل تقدر تتأكد إن الملف سليم بمقارنة الـmd5 بالرقم اللي فوق.
 
 اللينك الدائم اللي بيدّي آخر نسخة على طول:
 
-https://github.com/ghv7gc/madani-mushaf-apk/releases/latest/download/madani-mushaf-v1.4-c70.apk
+https://github.com/ghv7gc/madani-mushaf-apk/releases/latest/download/madani-mushaf-v1.4-c71.apk
 
 ## ملاحظة
 
